@@ -56,9 +56,11 @@ java -jar target/command.jar
 **Настройка переменных среды**
 
 **H2**
+
 application.recommendations-db.url= jdbc:h2:file:./transaction
 
 **PostgreSQL**
+
 spring.datasource.url= jdbc:postgresql://localhost:5432/dynamic_rules
 spring.datasource.username= user
 spring.datasource.password= 123
