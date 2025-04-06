@@ -1,6 +1,6 @@
 ## Командная работа по созданию сервиса рекомендаций пользователям банковских продуктов.
 
-### Исполнители:
+### Java-developer:
 [Irina Serebryakova](https://github.com/IrinaSerebryakova)
 ### Язык программирования:
 **Java**
