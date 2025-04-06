@@ -23,3 +23,15 @@ _Swagger_
 
 **Фреймворк для unit-тестирования:**
 _JUnit_
+
+Требования:
+
+
+[Трейсинг требований](https://github.com/users/IrinaSerebryakova/projects/2/views/6?sliceBy%5BcolumnId%5D=)
+
+Описание архитектуры приложения:
+
+
+Документация REST API:
+[Recommendation Service](http://localhost:8080/swagger-ui/index.html)
+
