@@ -40,7 +40,7 @@ _Maven_
 
 [Трейсинг требований](https://github.com/users/IrinaSerebryakova/projects/2/views/6?sliceBy%5BcolumnId%5D=)
 
-[Диаграмма вариантов использования системы](https://img.plantuml.biz/plantuml/png/NL5BIWD15DpFAHvP6J0RbxEG15Vk1F40Wvb5C9D8PaJSJHBHY44l88XuWSbdJ3CPsokyToFhTOS8BlhtkkfLTNKxpQ9HTfFqW_IgDxYEHb52qMKs79rdT_sOejiu7IPnqE0tBlaROyrVN4hUe2YbJZVf3G8tKwjrJ0VyoJ-ISy5BtiehS1C2mO1OSCr67b4QSuKAJhJ76jvwm27Xsl82KBrHlenbmWM6SJl3bKoRGSZlm6rbpXkiImSezHnw8nTft8Hf3vf2TzSi1wf2iNQlMOFtW9QmOdX3dRDJRA08PmvZvKdcyaA-ESRAsQfRS6ZLbal1YuNyiRDOWbcGqY5XKB1WQGOhBlxi7S7V2I-q8LZF-WQVLuLbvdtyYqARoBrhLtldyCQMD5wPgQwFLEEq-asgpsPl4fBjUD3Lp_u5)
+[Диаграмма вариантов использования системы](https://github.com/IrinaSerebryakova/recmsBankProducts/wiki/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D0%BE%D0%B2-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B)
 
 [Диаграмма классов](https://github.com/IrinaSerebryakova/recmsBankProducts/wiki/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2)
 
