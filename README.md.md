@@ -36,7 +36,7 @@ _JUnit_
 **Система сборки:**
 _Maven_
 
-**Требования:**
+[Требования к проекту](https://github.com/IrinaSerebryakova/recmsBankProducts/wiki/%D0%A4%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%83)
 
 [Трейсинг требований](https://github.com/users/IrinaSerebryakova/projects/2/views/6?sliceBy%5BcolumnId%5D=)
 
@@ -53,12 +53,12 @@ mvn clean package
 После сборки JAR-архива приложение можно запустить с помощью команды:
 java -jar target/command.jar
 
-# Настройка переменных среды
+**Настройка переменных среды**
 
-## H2
+**H2**
 application.recommendations-db.url= jdbc:h2:file:./transaction
 
-## PostgreSQL
+**PostgreSQL**
 spring.datasource.url= jdbc:postgresql://localhost:5432/dynamic_rules
 spring.datasource.username= user
 spring.datasource.password= 123
