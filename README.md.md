@@ -2,6 +2,7 @@
 
 ### Исполнители:
 **Ирина Серебрякова**
+[Irina Serebryakova](https://github.com/IrinaSerebryakova)
 ### Язык программирования:
 **Java**
 
