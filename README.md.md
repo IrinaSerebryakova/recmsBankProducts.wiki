@@ -6,17 +6,23 @@
 **Java**
 
 ### Стек технологий:
+**Среда выполнения Java:**
+_Для запуска приложения требуется Java Development Kit (JDK) версии 17 или выше._
+
 **Базы данных:**
-_PostgreSQL, H2 в формате read-only_
+_PostgreSQL (версия 13 или выше)_
+Убедитесь, что база данных создана и доступна по сети.
+Настройте пользователя с правами на чтение/запись в базу данных.
+_H2 в формате read-only_
+
+**Библиотека миграций:**
+_Liquibase_
 
 **Система управления версиями:**
 _Git_
 
-**Система сборки:**
-_Maven_
-
 **Библиотеки и фреймворки:**
-_Spring Framework_
+_Spring Boot_
 
 **Тестирование API:**
 _Swagger_
@@ -24,14 +30,34 @@ _Swagger_
 **Фреймворк для unit-тестирования:**
 _JUnit_
 
-Требования:
+**Система сборки:**
+_Maven_
 
+**Требования:**
 
 [Трейсинг требований](https://github.com/users/IrinaSerebryakova/projects/2/views/6?sliceBy%5BcolumnId%5D=)
 
-Описание архитектуры приложения:
-
+[Диаграмма классов](https://github.com/IrinaSerebryakova/recmsBankProducts/wiki/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2)
 
 Документация REST API:
 [Recommendation Service](http://localhost:8080/swagger-ui/index.html)
 
+**Команды для сборки JAR-архива**
+Убедитесь, что Maven установлен и доступен через командную строку:
+mvn -v
+Выполните следующую команду в корневой директории проекта:
+mvn clean package
+После сборки JAR-архива приложение можно запустить с помощью команды:
+java -jar target/command.jar
+
+# Настройка переменных среды
+
+## H2
+application.recommendations-db.url= jdbc:h2:file:./transaction
+
+## PostgreSQL
+spring.datasource.url= jdbc:postgresql://localhost:5432/dynamic_rules
+spring.datasource.username= user
+spring.datasource.password= 123
+spring.datasource.driver-class-name=org.postgresql.Driver
+spring.jpa.database-platform=org.hibernate.dialect.PostgreSQLDialect
