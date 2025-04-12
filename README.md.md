@@ -64,7 +64,11 @@ application.recommendations-db.url= jdbc:h2:file:./transaction
 **PostgreSQL**
 
 spring.datasource.url= jdbc:postgresql://localhost:5432/dynamic_rules
+
 spring.datasource.username= user
+
 spring.datasource.password= 123
+
 spring.datasource.driver-class-name=org.postgresql.Driver
+
 spring.jpa.database-platform=org.hibernate.dialect.PostgreSQLDialect
