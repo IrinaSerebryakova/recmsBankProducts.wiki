@@ -26,49 +26,54 @@ _Git_
 
 **Библиотеки и фреймворки:**
 _Spring Boot_
+_Spring Web_
+_Spring MVC_
+_Spring Data JPA_
+_Spring Security_
 
 **Тестирование API:**
 _Swagger_
 
-**Фреймворк для unit-тестирования:**
-_JUnit_
+**HTML-страницы:**
+_Thymeleaf_
+для отображения таблицы книг в веб-интерфейсе
+_Bootstrap_
+для стилизации таблицы книг
 
 **Система сборки:**
 _Maven_
 
-[Требования к проекту](https://github.com/IrinaSerebryakova/recmsBankProducts/wiki/%D0%A4%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BA-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%83)
-
-[Трейсинг требований](https://github.com/users/IrinaSerebryakova/projects/2/views/6?sliceBy%5BcolumnId%5D=)
-
-[Диаграмма вариантов использования системы](https://github.com/IrinaSerebryakova/recmsBankProducts/wiki/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D0%BE%D0%B2-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B)
-
-[Диаграмма классов](https://github.com/IrinaSerebryakova/recmsBankProducts/wiki/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2)
+[Требования к проекту]
+Разработать небольшой веб-сервис с авторизацией и возможностью управления списком книг.
+1. Авторизация по логину и паролю (можно in-memory, без регистрации)
+2. Добавлять, редактировать, удалять книги
+3. Хранить поля: id, vendorCode, title, year, brand, stock, price. Все данные сохраняются в базу данных.
+4. Выводить список книг в виде таблицы (Bootstrap+Thymeleaf)
+5. Поддерживать пагинацию и фильтрацию по title, brand, year
+6. REST API: GET /api/books, POST /api/books, PUT /api/books/{id}, DELETE /api/books/{id}
 
 Документация REST API:
-[Recommendation Service](http://localhost:8080/swagger-ui/index.html)
-
-**Команды для сборки JAR-архива**
-Убедитесь, что Maven установлен и доступен через командную строку:
-mvn -v
-Выполните следующую команду в корневой директории проекта:
-mvn clean package
-После сборки JAR-архива приложение можно запустить с помощью команды:
-java -jar target/command.jar
-
-**Настройка переменных среды**
-
-**H2**
-
-application.recommendations-db.url= jdbc:h2:file:./transaction
+[Bookman](http://localhost:8080/swagger-ui/index.html)
 
 **PostgreSQL**
 
-spring.datasource.url= jdbc:postgresql://localhost:5432/dynamic_rules
-
-spring.datasource.username= user
-
+# PostgreSQL
+spring.datasource.url= jdbc:postgresql://localhost:5432/books
+spring.datasource.username= bookman
 spring.datasource.password= 123
-
 spring.datasource.driver-class-name=org.postgresql.Driver
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
 
-spring.jpa.database-platform=org.hibernate.dialect.PostgreSQLDialect
+server.port=8080
+
+# Spring
+spring.application.name= bookman
+spring.jpa.hibernate.ddl-auto= update
+springdoc.swagger-ui.path=/swagger-ui.html
+springdoc.swagger-ui.enabled=true
+springdoc.api-docs.enabled=true
+spring.jpa.properties.hibernate.format_sql=true
+
+# Liquibase
+spring.liquibase.enabled=true
+spring.liquibase.change-log= classpath:liquibase/changelog-master.yml
